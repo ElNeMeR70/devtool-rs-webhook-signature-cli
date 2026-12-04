@@ -1,0 +1,8 @@
+[package]
+name = "devtool-rs-webhook-signature-cli"
+version = "1.0.0"
+edition = "2021"
+authors = ["Eng. Mahmoud Bek ElNemer <tt21913@gmail.com>"]
+description = "Constant-Time Webhook Signature Signer & Verifier — Zero-dependency Rust CLI"
+license = "MIT"
+repository = "https://github.com/ElNeMeR70/devtool-rs-webhook-signature-cli"
